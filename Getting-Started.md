@@ -97,6 +97,13 @@ If you need an interactive shell or similar on a computational node, please run 
   - Launching a non-interactive job to do interactive work is strongly discouraged. If you feel that you have an exception, please contact the system administrator prior to running the job. 
   - Both Grace and Pinnacle offer access through Open OnDemand. Open OnDemand has a number of options for graphical interactive jobs, such as Jupyter Lab/Notebook, R Studio Server, or a Linux desktop. 
 
-4. 
+### Estimating Needed Resources
+Users shall accurately estimate the resources needed for a job, such as number of cores, amount of memory per core, wall clock time needed to run the job, etc.
+  - Failure to accurately estimate these resource requests, especially underestimating them, could lead to problems both for you and others in running jobs. Jobs that are exceeding their requested resources can be immediately terminated by the system administrators, to avoid damaging the system.
+  - Inaccuracies in resource requests also can lead to inefficiencies in the scheduler, which potentially impacts everyone.
+  - Users who consistently overestimate resource requests by reserving large blocks of resources with a job, but then do not use them may have their privileges temporarily suspended and/or may have the priorities of all of their jobs lowered.
+  - Flagrant violators, particularly users who 'camp' on an interactive job (e.g. Jupyter Lab or Notebook) without actively using it may have their privileges temporarily suspended. Privileges will be re-instated after reviewing procedure with the system administrator.
+
+
 
 
