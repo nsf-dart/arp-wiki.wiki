@@ -1,5 +1,5 @@
 
-# Getting an Account
+# 1. Getting an Account
 
 
 The Arkansas Research Platform is primarily comprised of two computing resources in the State of Arkansas, Grace and Pinnacle. Both are shared resources and are for the most part 'self-service' resources.
@@ -30,7 +30,7 @@ The Arkansas Research Platform is primarily comprised of two computing resources
 
 ***
 
-# Terms and Conditions
+# 2. Terms and Conditions
 
 
 The resources provided through the Arkansas Research Platform are governed by the Institution's Code of Computing Practices. By requesting an account you are agreeing to abide by these policies. 
