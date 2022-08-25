@@ -1,7 +1,6 @@
 
 # Getting an Account
 
-***
 
 The Arkansas Research Platform is primarily comprised of two computing resources in the State of Arkansas, Grace and Pinnacle. Both are shared resources and are for the most part 'self-service' resources.
 
@@ -29,9 +28,10 @@ The Arkansas Research Platform is primarily comprised of two computing resources
 * All requests should include the name and email of a current faculty member (e.g. Instructor, Advisor, PI) who will be asked to approve the account request. 
 * For those participating in a statewide consortium, DART, CASE, and ASSET III account requests, please note the project with which you are associated. This information is required for NSF reporting. 
 
+***
+
 # Terms and Conditions
 
-***
 
 The resources provided through the Arkansas Research Platform are governed by the Institution's Code of Computing Practices. By requesting an account you are agreeing to abide by these policies. 
 
