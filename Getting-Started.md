@@ -74,3 +74,29 @@ Furthermore, you **AGREE NOT** to:
 * Forge communications to appear as if they came from another (spoofing)
 * Publish web pages that are in violation of the Code
 * Engage in any other activity that is in violation of the full Code of Computing Practices
+
+***
+
+# 3. System Etiquette
+
+The Arkansas Research Platform is a shared resource, and for the most part, a 'self-service' resource.  In order to be fair to all users, we have set the following rules.  Ignorance of the rules is not an acceptable excuse for bad behavior.
+
+### Login Nodes
+The login nodes are not meant for computation. Computationally intensive programs should be run as jobs using the queueing system. 
+  - Users caught running computationally extensive programs (including containers) on the login nodes without permission from the system administrators may have their privileges temporarily suspended. Privileges will be re-instated after reviewing procedure with the system administrator.
+  - The system administrators may kill computationally intensive programs running on the login nodes without warning to insure that other users are not adversely affected by the computationally intensive program. 
+  - Compiling programs is allowed, if you have no facilities on your personal computer for compiling programs.
+
+### Compute Nodes 
+Users may not directly login (e.g. use ssh) into any of the computational nodes, unless the user has an active job running on that node.
+  - Users caught logging into computational nodes that are not running an active job may have their privileges temporarily suspended. Privileges will be re-instated after reviewing procedure with the system administrator.
+  - Users may **only** login to compute nodes if you have a non-interactive job running on a particular computational node, you may ssh into that node to check that job's status, nothing else.
+
+### Interactive Jobs
+If you need an interactive shell or similar on a computational node, please run an interactive job. Interactive jobs include, for example, manually typing in shell commands. 
+  - Launching a non-interactive job to do interactive work is strongly discouraged. If you feel that you have an exception, please contact the system administrator prior to running the job. 
+  - Both Grace and Pinnacle offer access through Open OnDemand. Open OnDemand has a number of options for graphical interactive jobs, such as Jupyter Lab/Notebook, R Studio Server, or a Linux desktop. 
+
+4. 
+
+
