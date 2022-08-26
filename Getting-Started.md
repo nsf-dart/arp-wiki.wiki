@@ -117,17 +117,17 @@ Users shall accurately estimate the resources needed for a job, such as number o
 | Resource            | Storage Amount | Storage Time Allowed |
 | --------------------|:---------------|---------:|
 | Grace (UAMS)        |             |             |
-|   /local-scratch    |     any     |  <= 14 days |
-|   /scratch          |     any     |  <= 14 days |
-|   /storage          |     any     |  <= 4 months|
-|   /storage/home     |   <=1TB     |  Indefinite |
-|   /tmp              |     any     |  <= 14 days | 
+|   - /local-scratch  |     any     |  <= 14 days |
+|   - /scratch        |     any     |  <= 14 days |
+|   - /storage        |     any     |  <= 4 months|
+|   - /storage/home   |   <=1TB     |  Indefinite |
+|   - /tmp            |     any     |  <= 14 days | 
 | Pinnacle (UAF)      |             |             |
-|   /local-scratch    |     any     |  <= 14 days |
-|   /scratch          |     any     |  <= 14 days |
-|   /storage          |     any     |  <= 4 months|
-|   /storage/home     |   <=10TB    |  Indefinite |
-|   /tmp              |     any     |  <= 14 days | 
+|   - /local-scratch  |     any     |  <= 14 days |
+|   - /scratch        |     any     |  <= 14 days |
+|   - /storage        |     any     |  <= 4 months|
+|   - /storage/home   |   <=10TB    |  Indefinite |
+|   - /tmp            |     any     |  <= 14 days | 
 
 The Grace and Pinnacle storage systems (e.g. /home, /scratch, /storage) are not an appropriate place to archive or permanently store data or programs. These storage systems are not backed up.
   - Data or programs that are not in routine use by running jobs should be offloaded by the user to other storage, such as ROSS (the Research Object Storage System), Network-attached Storage (NAS), a user's own workstation, lab or departmental storage, or even to cloud storage, such as Box.
