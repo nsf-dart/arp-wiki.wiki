@@ -1,4 +1,6 @@
-
+<!-- Notes/Ideas
+1. A unified form for account request
+2. A form for requesting additional storage  -->
 # 1. Getting an Account
 
 
@@ -114,26 +116,69 @@ Users shall accurately estimate the resources needed for a job, such as number o
   - Flagrant violators, particularly users who 'camp' on an interactive job (e.g. Jupyter Lab or Notebook) without actively using it may have their privileges temporarily suspended. Privileges will be re-instated after reviewing procedure with the system administrator.
 
 ## 3.7 Storage Management
-| Resource            | Storage Amount | Storage Time Allowed |
-| --------------------|:---------------|---------:|
-| Grace (UAMS)        |             |             |
-|   - /local-scratch  |     any     |  <= 14 days |
-|   - /scratch        |     any     |  <= 14 days |
-|   - /storage        |     any     |  <= 4 months|
-|   - /storage/home   |   <=1TB     |  Indefinite |
-|   - /tmp            |     any     |  <= 14 days | 
-| Pinnacle (UAF)      |             |             |
-|   - /local-scratch  |     any     |  <= 14 days |
-|   - /scratch        |     any     |  <= 14 days |
-|   - /storage        |     any     |  <= 4 months|
-|   - /storage/home   |   <=10TB    |  Indefinite |
-|   - /tmp            |     any     |  <= 14 days | 
+| Resource              | Storage Amount | Storage Time Allowed |
+| ----------------------|:---------------|---------:|
+| **Grace (UAMS)**      |             |             |
+|   - `/scratch`        |     any     |  <= 14 days |
+|   - `/local-scratch`  |     any     |  <= 14 days |
+|   - `/storage`        |     any     |  <= 4 months|
+|   - `/storage/home`   |   <=1TB     |  Indefinite |
+|   - `/tmp`            |     any     |  <= 14 days | 
+| **Pinnacle (UAF)**    |             |             |
+|   - `/scratch`        |     any     |  <= 14 days |
+|   - `/local-scratch`  |     any     |  <= 14 days |
+|   - `/storage`        |     any     |  <= 4 months|
+|   - `/storage/home`   |   <=10TB    |  Indefinite |
+|   - `/tmp`            |     any     |  <= 14 days | 
 
-The Grace and Pinnacle storage systems (e.g. /home, /scratch, /storage) are not an appropriate place to archive or permanently store data or programs. These storage systems are not backed up.
+### Where are these storage locations found?
+  - `/scratch` refers to storage that is shared across all the nodes; intended to support large inputs/outputs directly required to process, or resulting from, computational jobs
+  - `/local-scratch` refers to storage on an individual compute node; this storage is __not__ shared across all nodes
+  - `/tmp` aka local tmp; refers to storage on an individual compute node
+  - `/storage` refers to the shared area of library files, such as package installs that are made avaialble to all users
+  - `/storage/home` refers to indivudal or group storage (aka "home directory") that resides in a location shared across all the nodes, including the login node
+
+### Storage FAQs
+The Grace and Pinnacle storage systems (e.g. `/home`, `/scratch`, `/storage`) are not an appropriate place to archive or permanently store data or programs. These storage systems are not backed up.
   - Data or programs that are not in routine use by running jobs should be offloaded by the user to other storage, such as ROSS (the Research Object Storage System), Network-attached Storage (NAS), a user's own workstation, lab or departmental storage, or even to cloud storage, such as Box.
   - Keep in mind that the storage systems, though highly redundant and quite reliable, are not backed up. The system administrators take no responsibility for any data loss that takes place on these storage systems. It is the responsibility of the user to backup their data.
-  - System administrators reserve the right to remove data in any directory on the Grace and Pinnacle storage systems that has not be accessed for 4 months or more (14 days if in /scratch, /local-scratch or /tmp). Data or programs that total less than or equal to 1 TB that are stored in the user's or group's home directory are exempt from this rule and may be kept indefinitely. If data or program storage in a user or group home directory exceeds 1 TB the user (or group) will be asked to bring storage back into compliance (<= 1TB total stored data or programs); If the user (or group) fails to bring storage back into compliance after the request from the system administrators, data that has not been accessed for 4 months or more will be removed from the user or group home directory.
+  - System administrators reserve the right to remove data in any directory on the Grace and Pinnacle storage systems that has not be accessed for 4 months or more (14 days if in /scratch, /local-scratch or /tmp). Data or programs that are stored in the user or group home directory are exempt from this rule and may be kept indefinitely. If data or program storage in a user or group home directory exceeds the storage limits specified in the above table; the user (or group) will be asked to bring storage back into compliance by a system administrator; If the user (or group) fails to bring storage back into compliance after the request from the system administrators, data that has not been accessed for 4 months or more will be removed from the user or group home directory.
   - Requests for additional space or longer storage duration should be directed to the system administrators as soon as the need is identified. To request additional storage or permission to store data. Approval must be received before exceeding storage or time limits.
   - Anyone found to be circumventing, or attempting to circumvent, storage management policies may have their privileges temporarily suspended. Privileges will be re-instated after reviewing procedure with the system administrator. Some examples include: creating bogus accounts, projects, or groups to extend storage limits; and/or by running scripts that 'touch' files to give them the appearance of being used.
 
-## 3.8 
+### Storage Best Practices
+#### Sensitive Data, PI/PII<sup>1</sup>, ePHI/PHI<sup>2</sup>, HIPAA<sup>3</sup>, and FERPA<sup>4</sup>
+- You should never put sensitive information, such as fully identified patient records, onto Grace or any of her storage systems. These systems are not considered HIPAA or FERPA repositories.
+- You should never attempt to access sensitive data on the Grace or Pinnacle networks. Such activity would be reported, and could result in disciplinary actions. If you attempt unauthorized access to data protected by HIPAA or FERPA regulations, you may be subject to criminal charges.
+- You agree to maintain the confidentiality of any information that you may encounter that does not belong to you. If the data is not yours, you may not disclose it to anyone without permission.
+
+<sup>1</sup> Personal Information (PI); Personally Identifiable Information (PII)
+<sup>2</sup> Personal Health Information (PHI); electronic Personal Health Information (ePHI)
+<sup>3</sup> Health Insurance Portability and Accountability Act (HIPPA); https://www.hhs.gov/hipaa/index.html
+<sup>4</sup> Family Educational Rights and Privacy Act (FERPA); https://studentprivacy.ed.gov/?src=fpco
+
+
+#### When to use each type of storage?
+  - `/scratch` 
+    - refers to storage that is shared across all the nodes; intended to support large inputs/outputs directly required to process, or resulting from, computational jobs
+    - users may temporarily store data in the /scratch directory
+    - data in the `/scratch` directory is not considered permanent, and could be purged of older data at any time
+    - do not count on keeping things in `/scratch` for more than 14 days after a job ends
+    - it is strongly recommended that users utilize data staging options to move data onto `/scratch` before the job starts, then copy the output data to outside storage after the job completes
+    - advantages of using `/scratch` include that it may be faster for long sequential reads and writes due to the large block size and parallelism on the shared storage system
+  - `/local-scratch` and `/tmp`
+    - refers to storage on an individual compute node; this storage is __not__ shared across all nodes; it is only available to the processes on that specific node
+    - each compute job has the option to use local scratch storage - `/tmp` or `/local-scratch` - on each node.  
+    - advantages of using `tmp` or `/local-scratch` include that accessing the local scratch storage incurs no network overhead; it can be faster than accessing `/scratch` if a program is doing lots of small, random reads and writes.  
+    - be sure to save any data results and/or intermediate results that write to `/local` scratch when the job is completed
+  - `/storage` 
+    - refers to the shared area of library files, such as package installs, that are made avaialble to all users
+    - do not store personal files in this area
+  - `/storage/home` 
+    - refers to indivudal or group storage (aka "home directory") that resides in a location shared across all the nodes, including the login node 
+    - this storage is created for each individual HPC user
+
+#### HPC Users Pro-Tip for Storage
+Always stage (move) data into a scratch area (local or shared, as needed) prior to the start of a job; after the job has completed, move (copy) data out of the scratch areas. After results have been moved (or copied) out of the scratch area - clean up any data in the local or shared storage that is no longer being used.
+
+
