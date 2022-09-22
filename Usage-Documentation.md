@@ -2,7 +2,7 @@
   - [1.1. Login to Open OnDemand for On Campus Users](#11-login-to-open-ondemand-for-on-campus-users)
   - [1.2. Login using Direct Secure Shell (`SSH`) for On Campus Users](#12-login-using-direct-secure-shell-ssh-for-on-campus-users)
   - [1.3. Login using Open OnDemand for VPN Users (UAF Only)](#13-login-using-open-ondemand-for-vpn-users-uaf-only)
-  - [1.4. Protect your password](#14-protect-your-password)
+- [2. Protect your password](#2-protect-your-password)
 
 
 # 1. Logging In for On Campus and VPN
@@ -35,7 +35,7 @@ For users who are off-campus, but are using the UAF Virtual Private Network [UAF
 
 
 
-## 1.4. Protect your password
+# 2. Protect your password
 The ARP administrators do not have the ability to reset, change, or otherwise modify your login credentials or password. If you have lost your password or need help gaining access to your account, please contact the IT department at your home institution.
 
 ARP administrators can only determine if a password attempt shows as failed or accepted. 

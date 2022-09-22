@@ -6,9 +6,6 @@ The University of Arkansas, Fayetteville (UAF) and the University of Arkansas fo
 - [3. Pinnacle at UAF](#3-pinnacle-at-uaf)
 - [4. Open OnDemand vs Command Line Interface](#4-open-ondemand-vs-command-line-interface)
 - [5. How to contact ARP administrators](#5-how-to-contact-arp-administrators)
-  - [5.1. Grace (UAMS)](#51-grace-uams)
-  - [5.2. Pinnacle (UAF)](#52-pinnacle-uaf)
-  - [5.3. Minimal, Reproducible Examples](#53-minimal-reproducible-examples)
 
 
 # 1. Comparison of Clusters
@@ -58,17 +55,17 @@ Command Line Interface, or CLI, refers to a command line program that accepts te
 
 Each resource within the ARP has a technical staff that administers the cluster. 
 
-## 5.1. Grace (UAMS)
+## 5.1. Grace (UAMS)  <!-- omit in toc -->
 At the University of Arkansas for Medical Sciences the Grace cluster is administered by Dr. Lawrence Tarbox.
 
 To report a problem, or to request assistance, please send an email to hpcadmin@uams.edu.
 
-## 5.2. Pinnacle (UAF)
+## 5.2. Pinnacle (UAF) <!-- omit in toc -->
 At the University of Arkansas, Fayetteville the Pinnacle cluster is administered by Dr. David Chaffin and Dr. Pawel Wolinski. Jeff Pummill provides user support and assistance.
 
 To report a problem, or to request assistance, please send an email to hpc-support@listserv.uark.edu.
 
-## 5.3. Minimal, Reproducible Examples
+## 5.3. Minimal, Reproducible Examples  <!-- omit in toc -->
 When requesting assistance or reporting problems, please try to provide as much detail as possible. 
 
 Consider reading up on **Minimal, Reproducible Examples** (sometimes called “reprex”, “min-reprex”, “repro” or just “example”)
