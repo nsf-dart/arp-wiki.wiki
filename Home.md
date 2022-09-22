@@ -15,8 +15,7 @@ The following table approximates a comparison of the two primary HPC resources a
 |  | 80 cores x 384; 16 cores x 192 | 1024 |
 |  | 128 | varies |
 | # of Nodes with GPUs | 4 x 2 Nvidia GPUs | 22 x 1 Nvidia GPU; 50 x 70 Nvidia GPUs
-| | | 
-
+| | | | 
 
 
 # Grace at UAMS
@@ -40,5 +39,5 @@ Command Line Interface, or CLI, refers to a command line program that accepts te
 | Use a single core on a single node | No | Yes |
 | Use all the cores on a single node | Yes | Yes |
 | Use multiple cores on multiple nodes | No | Yes |
-| Move files within your `home` directory | Yes | Yes |
+| Move files within `/storage/home`  | Yes | Yes |
 | | | |
