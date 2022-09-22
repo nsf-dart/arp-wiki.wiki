@@ -137,11 +137,11 @@ Users shall accurately estimate the resources needed for a job, such as number o
 | Storage Area     | Storage Amount | Storage Amount | Storage Time Allowed           |
 | :--------------- | :------------: | :------------: | :----------------------------: | 
 |                  | Grace (UAMS)   | Pinnacle (UAF) | Grace and Pinnacle (UAF)       |
-| `/local-scratch` | any            | any            |           <= 14 days           |
 | `/scratch`       | any            | any            |           <= 14 days           |
-| `/storage/home`  | <=1TB          | <=10TB         |           Indefinite           |
-| `/storage`       | any            | any            |          <= 4 months           |
+| `/local-scratch` | any            | any            |           <= 14 days           |
 | `/tmp`           | any            | any            |           <= 14 days           |
+| `/storage`       | any            | any            |          <= 4 months           |
+| `/storage/home`  | <=1TB          | <=10TB         |           Indefinite           |
 
 
 ### 3.7.1. Where are these storage locations found?
