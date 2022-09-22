@@ -3,14 +3,20 @@ The University of Arkansas, Fayetteville (UAF) and the University of Arkansas fo
 # Comparison of Clusters
 The following table approximates a comparison of the two primary HPC resources available through the ARP
 
-| Cluster Name | # of Compute Nodes | # of Cores per Node | Memory per Node (Gb) | # of Nodes with GPUs | 
-|:-------------|:------------------:|:--------------:|:------------:|:--------------------:|
-Grace (UAMS) | 96 Xeon | 28 | 128 | - |
-Grace (UAMS) | 96 Xeon Phi  | 64 | 384 x 80 cores; 192 x 16 cores | - |
-Grace (UAMS) | 4 Xeon  | 24 | 128 | 4 x 2 Nvidia GPUs |
-Pinnacle (UAF) | 248 varies | varies | varies | - |
-Pinnacle (UAF) | 100 dual Xeon | 32 | 192 | 22 x 1 Nvidia GPUs |
-Pinnacle (UAF) | 50 dual AMD | 64 | 1024 | 50 x 70 Nvidia GPUs
+| Cluster Name | Grace (UAMS) | Pinnacle (UAF) |
+|:-------------|:------------------:|:--------------:|
+| # of Compute Nodes | 96 Xeon | 100 dual Xeon |
+|  | 96 Xeon Phi | 50 dual AMD |
+|  | 4 Xeon | 248 varies |
+| # of Cores per Node | 28 | 32 |
+|  | 64 | 64 |
+|  | 24 | varies |
+| Memory per Node | 128 Gb | 192 Gb |
+|  | 80 cores x 384; 16 cores x 192 | 1024 |
+|  | 128 | varies |
+| # of Nodes with GPUs | 4 x 2 Nvidia GPUs | 22 x 1 Nvidia GPU; 50 x 70 Nvidia GPUs
+| | | 
+
 
 
 # Grace at UAMS
@@ -18,3 +24,21 @@ The primary system at UAMS is named Grace, after Rear Admiral Grace Hopper, a pi
 
 # Pinnacle at UAF
 The primary system at UAF is named Pinnacle, after "Pinnacle Mountain" in central Arkansas. Pinnacle is supposted by ~35 management/login/storage interface nodes, including 14 VM ssh login nodes. All components are interconnected via 100Gbps Infiniband interconnects for multi-node computing and are attached to external storage and the Internet.
+
+# Open OnDemand vs Command Line Interface
+Both Grace and Pinnacle support both the Open OnDemand web interface and Command Line Interface, but what are the differences?
+
+Open OnDemand, or OOD, is an intuitive, innovative, and interactive interface to remote computing resources. Read more about OOD: https://openondemand.org/
+
+Command Line Interface, or CLI, refers to a command line program that accepts text input to execute operating system functions (source: https://www.w3schools.com/whatis/whatis_cli.asp).
+
+| Task | Open OnDemand | Command Line Interface |
+|:-------------|:------------------:|:--------------:|
+| Use Interactive Apps, such as RStudio, Jupyter, and MATLAB | Yes | No |
+| Use an Interactive Desktop | Yes | No |
+| Run a job interactively through application software, such as R, python, and matlab  | Yes | Yes |
+| Use a single core on a single node | No | Yes |
+| Use all the cores on a single node | Yes | Yes |
+| Use multiple cores on multiple nodes | No | Yes |
+| Move files within your `home` directory | Yes | Yes |
+| | | |
