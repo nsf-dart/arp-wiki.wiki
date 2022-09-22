@@ -15,9 +15,6 @@
     - [3.7.1. Where are these storage locations found?](#371-where-are-these-storage-locations-found)
     - [3.7.2. Storage FAQs](#372-storage-faqs)
     - [3.7.3. Storage Best Practices](#373-storage-best-practices)
-      - [3.7.3.1. Sensitive Data, PI/PII1, ePHI/PHI2, HIPAA3, and FERPA4](#3731-sensitive-data-pipii1-ephiphi2-hipaa3-and-ferpa4)
-      - [3.7.3.2. When to use each type of storage?](#3732-when-to-use-each-type-of-storage)
-      - [3.7.3.3. HPC Users Pro-Tip for Storage](#3733-hpc-users-pro-tip-for-storage)
 - [4. Glossary / Terminology](#4-glossary--terminology)
 
 
@@ -162,7 +159,7 @@ The Grace and Pinnacle storage systems (e.g. `/home`, `/scratch`, `/storage`) ar
 
 
 ### 3.7.3. Storage Best Practices
-#### 3.7.3.1. Sensitive Data, PI/PII<sup>1</sup>, ePHI/PHI<sup>2</sup>, HIPAA<sup>3</sup>, and FERPA<sup>4</sup> 
+#### 3.7.3.1. Sensitive Data, PI/PII<sup>1</sup>, ePHI/PHI<sup>2</sup>, HIPAA<sup>3</sup>, and FERPA<sup>4</sup>  <!-- omit in toc -->
 - You should never put sensitive information, such as fully identified patient records, onto Grace or any of her storage systems. These systems are not considered HIPAA or FERPA repositories.
 - You should never attempt to access sensitive data on the Grace or Pinnacle networks. Such activity would be reported, and could result in disciplinary actions. If you attempt unauthorized access to data protected by HIPAA or FERPA regulations, you may be subject to criminal charges.
 - You agree to maintain the confidentiality of any information that you may encounter that does not belong to you. If the data is not yours, you may not disclose it to anyone without permission.
@@ -173,7 +170,7 @@ The Grace and Pinnacle storage systems (e.g. `/home`, `/scratch`, `/storage`) ar
 <sup>4</sup> Family Educational Rights and Privacy Act (FERPA); https://studentprivacy.ed.gov/?src=fpco
 
 
-#### 3.7.3.2. When to use each type of storage?
+#### 3.7.3.2. When to use each type of storage? <!-- omit in toc -->
   - `/scratch` 
     - refers to storage that is shared across all the nodes; intended to support large inputs/outputs directly required to process, or resulting from, computational jobs
     - users may temporarily store data in the /scratch directory
@@ -193,7 +190,7 @@ The Grace and Pinnacle storage systems (e.g. `/home`, `/scratch`, `/storage`) ar
     - refers to indivudal or group storage (aka "home directory") that resides in a location shared across all the nodes, including the login node 
     - this storage is created for each individual HPC user
 
-#### 3.7.3.3. HPC Users Pro-Tip for Storage
+#### 3.7.3.3. HPC Users Pro-Tip for Storage <!-- omit in toc -->
 Always stage (move) data into a scratch area (local or shared, as needed) prior to the start of a job; after the job has completed, move (copy) data out of the scratch areas. After results have been moved (or copied) out of the scratch area - clean up any data in the local or shared storage that is no longer being used.
 
 ***
