@@ -23,3 +23,6 @@ screenshot goes here
 1. Run the `.msi` file that you downloaded. If the file was saved to your Downloads folder, navigate to that folder and double-click the .msi file to run it. 
 2. In most cases, it's best to install the application to the recommended default destination location.
 
+![screenshot of putty msi downloads] (..\images\qrg-putty-msi.png)
+
+
