@@ -49,11 +49,23 @@ These instructions will only work if this is the first time you are installing W
 
 4. The installation will be completed once the following message is displayed, "The requested operation is successful. Changes will not be effective until the system is rebooted."
 
-[[https://github.com/nsf-dart/arp-wiki/blob/a812145f2e9deed9c364a49f1657535683cb1e2e/images/qrg-wsl-install-complete.png]]
+[[https://github.com/nsf-dart/arp-wiki/blob/b33878800bcdbfc007a8de33582da20480122413/images/qrg-wsl-install-3.png]]
 
-5. Restart your computer. Make sure to save any work in progress prior to restarting your computer.
+5. Restart your computer. Prior to restarting your computer, make sure to save any work in progress in other programs.
 
-6. 
+6. After your computer has restarted you may see the following message, or a similar message.
+
+[[https://github.com/nsf-dart/arp-wiki/blob/60a663e08456b51c575bece78f50c479dc8e1629/images/qrg-wsl-install-4a.png]]
+
+7. The installation resumes; unless otherwise specified, WSL will install [Ubuntu](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwip7sri66v6AhUenWoFHV9VDwoQFnoECBcQAQ&url=https%3A%2F%2Fubuntu.com%2F&usg=AOvVaw2rCPswrQjG-wz9NMu3AIrK) - a Linux distribution based on Debian and composed mostly of free and open-source software.
+
+[[https://github.com/nsf-dart/arp-wiki/blob/60a663e08456b51c575bece78f50c479dc8e1629/images/qrg-wsl-install-4b.png]]
+
+8. Once you have installed WSL, you will need to create a user account and password for your newly installed Linux distribution.
+  
+* Before you begin, review the **[Best Practices for Setting up WSL](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password)**
+
+[[https://github.com/nsf-dart/arp-wiki/blob/60a663e08456b51c575bece78f50c479dc8e1629/images/qrg-wsl-install-5.png]]
 
 ---
 
