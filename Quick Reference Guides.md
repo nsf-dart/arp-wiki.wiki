@@ -12,10 +12,10 @@ Below are three `ssh` client options for Windows users. You need only to complet
 
 ---
 
-## 1.1. Windows Subsystem for Linux (Recommended)
+## 1.1. Windows Subsystem for Linux - WSL (Recommended)
 Windows Subsystem for Linux (WSL) lets developers run a GNU/Linux environment -- including most command-line tools, utilities, and applications -- directly on Windows, unmodified, without the overhead of a traditional virtual machine or dual-boot setup.
 
-### 1.1.1. Prerequisites 
+### 1.1.1. Prerequisites for WSL
 You must be running Windows 10 version 2004 and higher (Build 19041 and higher) or Windows 11.
 
 To check your Windows version and build number:
@@ -87,6 +87,8 @@ Most users will download the 64-bit x86 version of Putty.
 [[https://github.com/nsf-dart/arp-wiki/blob/a812145f2e9deed9c364a49f1657535683cb1e2e/images/qrg-putty-install-3.png]]
 
 5. Click the **Install** button to begin the installation. After the installation is complete; click **Finish**. 
+
+6. From the Windows Search bar, type in **PuTTY** and launch the program to confirm that the installation was successful.
 
 
 ## 1.4. References
