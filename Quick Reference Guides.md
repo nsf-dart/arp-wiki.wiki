@@ -11,7 +11,7 @@ Below are three `ssh` client options for Windows users. You only need to complet
 ## 1.1. Windows Subsystem for Linux (Recommended)
 Windows Subsystem for Linux (WSL) lets developers run a GNU/Linux environment -- including most command-line tools, utilities, and applications -- directly on Windows, unmodified, without the overhead of a traditional virtual machine or dual-boot setup.
 
-### Prerequisites 
+### 1.1.1. Prerequisites 
 You must be running Windows 10 version 2004 and higher (Build 19041 and higher) or Windows 11.
 
 To check your Windows version and build number:
@@ -29,7 +29,7 @@ To check your Windows version and build number:
 
 
 
-### Install WSL
+### 1.1.2. Install WSL
 These instructions will only work if this is the first time you are installing WSL. For additional instruction on installing a new distribution and/or uninstalling WSL, please refer to the Microsoft instructions: https://learn.microsoft.com/en-us/windows/wsl/install.
 
 1. From the Windows Search bar, type in `PowerShell` or `Command Line`; when the search results come up, click on the option to `Run as Administrator`.
