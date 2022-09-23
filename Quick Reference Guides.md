@@ -17,17 +17,34 @@ You must be running Windows 10 version 2004 and higher (Build 19041 and higher) 
 To check your Windows version and build number:
 * Press the Windows logo key + R;
 * Type `winver`, select OK. 
+
+[[https://github.com/nsf-dart/arp-wiki/blob/fdab358270b91d38b723acfd1f87b8fbd3e3b212/images/qrg-wsl-check-version-1.png]]
+
+
+[[https://github.com/nsf-dart/arp-wiki/blob/fdab358270b91d38b723acfd1f87b8fbd3e3b212/images/qrg-wsl-check-version-2.png | alt=In this example, the OS is Windows 10 and the OS Build is 19044.1889 which complies with the prerequisites for installing WSL]]
+
 * If your version of windows is not compliant:
   * you may update to the latest Windows version by selecting Start > Settings > Windows Update > Check for updates; OR
   * you may select an alternative `ssh` client, such as PuTTY.
 
+
+
 ### Install WSL
 These instructions will only work if this is the first time you are installing WSL. For additional instruction on installing a new distribution and/or uninstalling WSL, please refer to the Microsoft instructions: https://learn.microsoft.com/en-us/windows/wsl/install.
 
-1. 
+1. From the Windows Search bar, type in `PowerShell` or `Command Line`; when the search results come up, click on the option to `Run as Administrator`.
 
+[[https://github.com/nsf-dart/arp-wiki/blob/a1979a5bbcb7e39a9780163680f2cf7cd0fe6f41/images/qrg-wsl-install-1b.png]]
 
+2. When the `PowerShell` (or `Command Line`) window opens; verify that the window title specifies, **Administrator: Windows PowerShell**.
 
+3. Type `wsl --install` after the prompt; press Enter.
+
+[[https://github.com/nsf-dart/arp-wiki/blob/a1979a5bbcb7e39a9780163680f2cf7cd0fe6f41/images/qrg-wsl-install-2b.png]]
+
+4. The installation will be completed once the following message is displayed, "The requested operation is successful. Changes will not be effective until the system is rebooted."
+
+[[https://github.com/nsf-dart/arp-wiki/blob/a812145f2e9deed9c364a49f1657535683cb1e2e/images/qrg-wsl-install-complete.png]]
 
 
 ## 1.2. PuTTY
