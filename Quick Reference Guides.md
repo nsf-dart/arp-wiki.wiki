@@ -67,6 +67,21 @@ These instructions will only work if this is the first time you are installing W
 
 [[https://github.com/nsf-dart/arp-wiki/blob/60a663e08456b51c575bece78f50c479dc8e1629/images/qrg-wsl-install-5.png]]
 
+* This User Name and Password is specific to each separate Linux distribution that you install and has no bearing on your Windows user name.
+
+* Please note that whilst entering the Password, nothing will appear on screen. This is called blind typing. You won't see what you are typing, this is completely normal.
+
+* Once you create a User Name and Password, the account will be your default user for the distribution and automatically sign-in on launch.
+
+* This account will be considered the Linux administrator, with the ability to run sudo (Super User Do) administrative commands.
+
+* Each Linux distribution running on WSL has its own Linux user accounts and passwords. You will have to configure a Linux user account every time you add a distribution, reinstall, or reset.
+
+9. After you have successfully setup your username and password for your Linux distribution, then you will see a screen similar to the following:
+
+[[https://github.com/nsf-dart/arp-wiki/blob/39bc71ccec0aae893be37ee73978edcb3c4b17de/images/qrg-wsl-install-6.png]]
+
+
 ---
 
 ## 1.2. MobaXterm
