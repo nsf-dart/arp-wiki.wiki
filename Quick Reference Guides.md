@@ -81,12 +81,19 @@ These instructions will only work if this is the first time you are installing W
 
 [[https://github.com/nsf-dart/arp-wiki/blob/39bc71ccec0aae893be37ee73978edcb3c4b17de/images/qrg-wsl-install-6.png]]
 
+10.  From the Windows Search bar, type in **wsl** and run to confirm that the installation was successful.
+
+*Optional Step*: You may want to install Windows Terminal in addition to setting up WSL. Windows Terminal can run any application with a command line interface. Its main features include multiple tabs, panes, Unicode and UTF-8 character support, a GPU accelerated text rendering engine, and the ability to create your own themes and customize text, colors, backgrounds, and shortcuts. More on Windows Terminal here: https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-windows-terminal
+
+
+
 
 ---
 
 ## 1.2. MobaXterm
 [MobaXterm](https://mobaxterm.mobatek.net/) is your ultimate toolbox for remote computing. In a single Windows application, it provides loads of functions that are tailored for programmers, webmasters, IT administrators and pretty much all users who need to handle their remote jobs in a more simple fashion.
 
+Coming soon.
 
 ---
 
