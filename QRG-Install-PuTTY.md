@@ -9,8 +9,6 @@
   * For Windows users, an `ssh` client will need to be installed if you have not previously installed one. ARP administrators recommend using [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). 
 
 
-*Instructions are adapted from: https://faculty.cs.niu.edu/~mcmahon/CS241/Notes/PuTTY_installation.html*
-
 PuTTY is an easy-to-use telnet and Secure Shell (SSH) program for Windows developed by Simon Tatham. PuTTY works on all versions of Windows. 
 
 ### 1.1.1. Download the installer
@@ -23,6 +21,8 @@ screenshot goes here
 1. Run the `.msi` file that you downloaded. If the file was saved to your Downloads folder, navigate to that folder and double-click the .msi file to run it. 
 2. In most cases, it's best to install the application to the recommended default destination location.
 
-![screenshot of putty msi downloads] (..\images\qrg-putty-msi.png)
+[[https://github.com/nsf-dart/arp-wiki/blob/a97c24d02ef0e935e37bbfbff355fa1eb4bdcf02/images/qrg-putty-msi.png]]
 
 
+### References
+*Instructions are adapted from: https://faculty.cs.niu.edu/~mcmahon/CS241/Notes/PuTTY_installation.html*
