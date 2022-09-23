@@ -37,7 +37,7 @@ To check your Windows version and build number:
 ### 1.1.2. Install WSL
 These instructions will only work if this is the first time you are installing WSL. For additional instruction on installing a new distribution and/or uninstalling WSL, please refer to the Microsoft instructions: https://learn.microsoft.com/en-us/windows/wsl/install.
 
-1. From the Windows Search bar, type in `PowerShell` or `Command Line`; when the search results come up, click on the option to `Run as Administrator`.
+1. From the Windows Search bar, type in `PowerShell` or `Command Line`; when the search results come up, click on the option to **Run as Administrator**.
 
 [[https://github.com/nsf-dart/arp-wiki/blob/a1979a5bbcb7e39a9780163680f2cf7cd0fe6f41/images/qrg-wsl-install-1b.png]]
 
@@ -70,6 +70,8 @@ PuTTY is an easy-to-use telnet and Secure Shell (SSH) program for Windows develo
 1. Visit the [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) download page.
 2. Click on the appropriate `installer.msi` link to download the latest version of PuTTY. If you are unsure of which version to download, refer to the PuTTY FAQs or ask a trusted IT professional.
 
+Most users will download the 64-bit x86 version of Putty.
+
 [[https://github.com/nsf-dart/arp-wiki/blob/a97c24d02ef0e935e37bbfbff355fa1eb4bdcf02/images/qrg-putty-msi.png]]
 
 ### 1.3.2. Install the application
@@ -84,7 +86,7 @@ PuTTY is an easy-to-use telnet and Secure Shell (SSH) program for Windows develo
 4. You may change the option for "Add shortcut to PuTTY on the Desktop" by clicking on the dropdown to the left of the option, if desired.
 [[https://github.com/nsf-dart/arp-wiki/blob/a812145f2e9deed9c364a49f1657535683cb1e2e/images/qrg-putty-install-3.png]]
 
-5. Click the **Install** button to complete the installation.
+5. Click the **Install** button to begin the installation. After the installation is complete; click **Finish**. 
 
 
 ## 1.4. References
