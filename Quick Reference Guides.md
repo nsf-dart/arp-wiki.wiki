@@ -30,7 +30,7 @@ To check your Windows version and build number:
 
 * If your version of windows is not compliant:
   * you may update to the latest Windows version by selecting Start > Settings > Windows Update > Check for updates; OR
-  * you may select an alternative `ssh` client, such as PuTTY.
+  * you may select an alternative `ssh` client, such as MobaXterm or PuTTY.
 
 
 
@@ -74,8 +74,17 @@ PuTTY is an easy-to-use telnet and Secure Shell (SSH) program for Windows develo
 
 ### 1.3.2. Install the application
 1. Run the `.msi` file that you downloaded. If the file was saved to your Downloads folder, navigate to that folder and double-click the .msi file to run it. 
-2. In most cases, it's best to install the application to the recommended default destination location.
 
+2. On the installation window, select **Next** to begin the installation.
+[[https://github.com/nsf-dart/arp-wiki/blob/a812145f2e9deed9c364a49f1657535683cb1e2e/images/qrg-putty-install-1.png]]
+
+3. In most cases, it's best to install the application to the recommended default destination location.
+[[https://github.com/nsf-dart/arp-wiki/blob/a812145f2e9deed9c364a49f1657535683cb1e2e/images/qrg-putty-install-2.png]]
+
+4. You may change the option for "Add shortcut to PuTTY on the Desktop" by clicking on the dropdown to the left of the option, if desired.
+[[https://github.com/nsf-dart/arp-wiki/blob/a812145f2e9deed9c364a49f1657535683cb1e2e/images/qrg-putty-install-3.png]]
+
+5. Click the **Install** button to complete the installation.
 
 
 ## 1.4. References
