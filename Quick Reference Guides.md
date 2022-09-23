@@ -1,5 +1,15 @@
 The following Quick Referece Guides (QRGs) are intended to assist users in completing various tasks related to ARP resources.
 
+- [1. QRG: `SSH` Clients for Windows Users](#1-qrg-ssh-clients-for-windows-users)
+  - [1.1. Windows Subsystem for Linux - WSL (Recommended)](#11-windows-subsystem-for-linux---wsl-recommended)
+    - [1.1.1. Prerequisites for WSL](#111-prerequisites-for-wsl)
+    - [1.1.2. Install WSL](#112-install-wsl)
+  - [1.2. PuTTY](#12-putty)
+    - [1.2.1. Download the installer](#121-download-the-installer)
+    - [1.2.2. Install the application](#122-install-the-application)
+  - [1.3. References](#13-references)
+
+
 # 1. QRG: `SSH` Clients for Windows Users
 
 `SSH` access requires that you have an `ssh` client installed on your computer. 
@@ -90,17 +100,10 @@ These instructions will only work if this is the first time you are installing W
 
 ---
 
-## 1.2. MobaXterm
-[MobaXterm](https://mobaxterm.mobatek.net/) is your ultimate toolbox for remote computing. In a single Windows application, it provides loads of functions that are tailored for programmers, webmasters, IT administrators and pretty much all users who need to handle their remote jobs in a more simple fashion.
-
-Coming soon.
-
----
-
-## 1.3. PuTTY
+## 1.2. PuTTY
 PuTTY is an easy-to-use telnet and Secure Shell (SSH) program for Windows developed by Simon Tatham. PuTTY works on all versions of Windows. 
 
-### 1.3.1. Download the installer
+### 1.2.1. Download the installer
 1. Visit the [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) download page.
 2. Click on the appropriate `installer.msi` link to download the latest version of PuTTY. If you are unsure of which version to download, refer to the PuTTY FAQs or ask a trusted IT professional.
 
@@ -108,7 +111,7 @@ Most users will download the 64-bit x86 version of Putty.
 
 [[https://github.com/nsf-dart/arp-wiki/blob/a97c24d02ef0e935e37bbfbff355fa1eb4bdcf02/images/qrg-putty-msi.png]]
 
-### 1.3.2. Install the application
+### 1.2.2. Install the application
 1. Run the `.msi` file that you downloaded. If the file was saved to your Downloads folder, navigate to that folder and double-click the .msi file to run it. 
 
 2. On the installation window, select **Next** to begin the installation.
@@ -125,7 +128,7 @@ Most users will download the 64-bit x86 version of Putty.
 6. From the Windows Search bar, type in **PuTTY** and launch the program to confirm that the installation was successful.
 
 
-## 1.4. References
+## 1.3. References
 *WSL Instructions are adapted from: https://learn.microsoft.com/en-us/windows/wsl/*
 
 *PuTTY Instructions are adapted from: https://faculty.cs.niu.edu/~mcmahon/CS241/Notes/PuTTY_installation.html*
