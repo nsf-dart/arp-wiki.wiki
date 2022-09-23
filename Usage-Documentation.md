@@ -28,7 +28,11 @@ The web portal has an `ssh` text emulator 'in-browser' so no additional ssh clie
 
 
 ## 1.3. Login using Open OnDemand for VPN Users (UAF Only)
-For users who are off-campus, but are using the UAF Virtual Private Network [UAF VPN](https://its.uark.edu/network-access/vpn/index.php): You will first connect to the VPN using your UARK credentials, then go to https://hpc-portal.uark.edu and re-enter your credentials when prompted using just your username (without the @uark.edu) and password.
+For users who are off-campus, but are using the UAF Virtual Private Network [UAF VPN](https://its.uark.edu/network-access/vpn/index.php): 
+
+1. You will first connect to the VPN using your UARK credentials; 
+   
+2. Next, go to https://hpc-portal.uark.edu and re-enter your credentials when prompted using just your username (without the @uark.edu) and password.
 
 
 
