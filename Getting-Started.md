@@ -131,9 +131,8 @@ Users shall accurately estimate the resources needed for a job, such as number o
   - Flagrant violators, particularly users who 'camp' on an interactive job (e.g. Jupyter Lab or Notebook) without actively using it may have their privileges temporarily suspended. Privileges will be re-instated after reviewing procedure with the system administrator.
 
 ## 3.7. Storage Management
-| Storage Area     | Storage Amount | Storage Amount | Storage Time Allowed           |
+|                  | Grace (UAMS) Storage Quota per User  | Pinnacle (UAF) Storage Quota per User | Grace and Pinnacle Maximum Storage Time       |
 | :--------------- | :------------: | :------------: | :----------------------------: | 
-|                  | Grace (UAMS)   | Pinnacle (UAF) | Grace and Pinnacle (UAF)       |
 | `/scratch`       | any            | any            |           <= 14 days           |
 | `/local-scratch` | any            | any            |           <= 14 days           |
 | `/tmp`           | any            | any            |           <= 14 days           |
