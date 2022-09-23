@@ -1,4 +1,6 @@
-# 1. Quick Reference Guide: `SSH` Clients for Windows Users
+The following Quick Referece Guides (QRGs) are intended to assist users in completing various tasks related to ARP resources.
+
+# 1. QRG: `SSH` Clients for Windows Users
 
 `SSH` access requires that you have an `ssh` client installed on your computer. 
 
@@ -6,7 +8,9 @@
 
   * For Windows users, an `ssh` client will need to be installed if you have not previously installed one.
 
-Below are three `ssh` client options for Windows users. You only need to complete the installation for one of these clients. 
+Below are three `ssh` client options for Windows users. You need only to complete the installation for one of these clients. 
+
+---
 
 ## 1.1. Windows Subsystem for Linux (Recommended)
 Windows Subsystem for Linux (WSL) lets developers run a GNU/Linux environment -- including most command-line tools, utilities, and applications -- directly on Windows, unmodified, without the overhead of a traditional virtual machine or dual-boot setup.
@@ -20,6 +24,7 @@ To check your Windows version and build number:
 
 [[https://github.com/nsf-dart/arp-wiki/blob/fdab358270b91d38b723acfd1f87b8fbd3e3b212/images/qrg-wsl-check-version-1.png]]
 
+* In this example, the OS is Windows 10 and the OS Build is 19044.1889 which complies with the prerequisites for installing WSL
 
 [[https://github.com/nsf-dart/arp-wiki/blob/fdab358270b91d38b723acfd1f87b8fbd3e3b212/images/qrg-wsl-check-version-2.png | alt=In this example, the OS is Windows 10 and the OS Build is 19044.1889 which complies with the prerequisites for installing WSL]]
 
@@ -46,23 +51,34 @@ These instructions will only work if this is the first time you are installing W
 
 [[https://github.com/nsf-dart/arp-wiki/blob/a812145f2e9deed9c364a49f1657535683cb1e2e/images/qrg-wsl-install-complete.png]]
 
+5. Restart your computer. Make sure to save any work in progress prior to restarting your computer.
 
-## 1.2. PuTTY
+6. 
+
+---
+
+## 1.2. MobaXterm
+[MobaXterm](https://mobaxterm.mobatek.net/) is your ultimate toolbox for remote computing. In a single Windows application, it provides loads of functions that are tailored for programmers, webmasters, IT administrators and pretty much all users who need to handle their remote jobs in a more simple fashion.
+
+
+---
+
+## 1.3. PuTTY
 PuTTY is an easy-to-use telnet and Secure Shell (SSH) program for Windows developed by Simon Tatham. PuTTY works on all versions of Windows. 
 
-### 1.2.1. Download the installer
+### 1.3.1. Download the installer
 1. Visit the [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) download page.
 2. Click on the appropriate `installer.msi` link to download the latest version of PuTTY. If you are unsure of which version to download, refer to the PuTTY FAQs or ask a trusted IT professional.
 
 [[https://github.com/nsf-dart/arp-wiki/blob/a97c24d02ef0e935e37bbfbff355fa1eb4bdcf02/images/qrg-putty-msi.png]]
 
-### 1.2.2. Install the application
+### 1.3.2. Install the application
 1. Run the `.msi` file that you downloaded. If the file was saved to your Downloads folder, navigate to that folder and double-click the .msi file to run it. 
 2. In most cases, it's best to install the application to the recommended default destination location.
 
 
 
-## 1.3. References
+## 1.4. References
 *WSL Instructions are adapted from: https://learn.microsoft.com/en-us/windows/wsl/*
 
 *PuTTY Instructions are adapted from: https://faculty.cs.niu.edu/~mcmahon/CS241/Notes/PuTTY_installation.html*
