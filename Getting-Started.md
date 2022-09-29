@@ -159,7 +159,7 @@ The Grace and Pinnacle storage systems (e.g. `/home`, `/scratch`, `/storage`) ar
 
 ### 3.7.3. Storage Best Practices
 #### 3.7.3.1. Sensitive Data, PI/PII<sup>1</sup>, ePHI/PHI<sup>2</sup>, HIPAA<sup>3</sup>, and FERPA<sup>4</sup>  <!-- omit in toc -->
-- You should never put sensitive information, such as fully identified patient records, onto Grace or any of her storage systems. These systems are not considered HIPAA or FERPA repositories.
+- You should never put sensitive information, such as fully identified patient records, onto Grace or any of the storage systems. These systems are not considered HIPAA or FERPA repositories.
 - You should never attempt to access sensitive data on the Grace or Pinnacle networks. Such activity would be reported, and could result in disciplinary actions. If you attempt unauthorized access to data protected by HIPAA or FERPA regulations, you may be subject to criminal charges.
 - You agree to maintain the confidentiality of any information that you may encounter that does not belong to you. If the data is not yours, you may not disclose it to anyone without permission.
 
