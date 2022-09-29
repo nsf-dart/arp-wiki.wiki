@@ -2,8 +2,9 @@
   - [1.1. Login to Open OnDemand for On Campus Users](#11-login-to-open-ondemand-for-on-campus-users)
   - [1.2. Login using Direct Secure Shell (`SSH`) for On Campus Users](#12-login-using-direct-secure-shell-ssh-for-on-campus-users)
   - [1.3. Login using Open OnDemand for VPN Users (UAF Only)](#13-login-using-open-ondemand-for-vpn-users-uaf-only)
-  - [Login using Direct Secure Shell (`SSH`) for Off Campus Users via the ScienceDMZ](#login-using-direct-secure-shell-ssh-for-off-campus-users-via-the-sciencedmz)
-- [2. Protect your password](#2-protect-your-password)
+- [2. Login for Off Campus using Direct Secure Shell (`SSH`) for Off Campus Users, without the VPN, using the ScienceDMZ](#2-login-for-off-campus-using-direct-secure-shell-ssh-for-off-campus-users-without-the-vpn-using-the-sciencedmz)
+- [3. Login Advisor for UAF](#3-login-advisor-for-uaf)
+- [4. Protect your password](#4-protect-your-password)
 
 
 # 1. Logging In for On Campus and VPN
@@ -36,7 +37,7 @@ For users who are off-campus, but are using the UAF Virtual Private Network [UAF
 2. Next, go to https://hpc-portal.uark.edu and re-enter your credentials when prompted using just your username (without the @uark.edu) and password.
 
 
-## Login using Direct Secure Shell (`SSH`) for Off Campus Users via the ScienceDMZ
+# 2. Login for Off Campus using Direct Secure Shell (`SSH`) for Off Campus Users, without the VPN, using the ScienceDMZ
 For users who are off-campus, but are **not** using the UAF Virtual Private Network, access to Pinnacle can be granted through the ScienceDMZ.
 
 This process registers the source IP address of the user's client machine, and then adds that IP to the list of IP addresses that are allowed to pass traffic to the Pinnacle login nodes.
@@ -64,8 +65,17 @@ This process registers the source IP address of the user's client machine, and t
 
 * If you see this `NOTE: pinnacle-l5 cannot route outside of UAF campus network. For git/wget/conda operations please use pinnacle-l[6,7,13,14]` this only means that . . . [ask pawel] 
 
+# 3. Login Advisor for UAF
+ Due to network security concerns, UAF ITS networking team restricts access to AHPCC resources. IP addresses of AHPCC clients are divided into 3 groups:
 
-# 2. Protect your password
+  * UAF campus
+  * Research network
+  * Commodity internet
+
+The appropriate login point and login method to AHPCC depend on which of these 3 IP groups the source IP belongs to. [AHPCC Login Advisor](https://hpcwiki.uark.edu/account-scripts/login-adivsor/) attempts to point users to the correct login point and method. 
+
+
+# 4. Protect your password
 The ARP administrators do not have the ability to reset, change, or otherwise modify your login credentials or password. If you have lost your password or need help gaining access to your account, please contact the IT department at your home institution.
 
 ARP administrators can only determine if a password attempt shows as failed or accepted. 
